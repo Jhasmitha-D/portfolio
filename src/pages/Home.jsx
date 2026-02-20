@@ -32,6 +32,7 @@ const Home = () => {
         </div>
 
         {/* 2. Responsive CV Download Button */}
+        
         <div className="flex justify-center gap-4">
           <a 
             href="/Jhasmitha_D_CV.pdf" 
